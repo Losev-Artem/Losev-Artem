@@ -1,4 +1,4 @@
-## Hi there 👋
+#  Hi there! 👋 I'm Losev-Artem 👨‍💻
 
 <!--
 **Losev-Artem/Losev-Artem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
